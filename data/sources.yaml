@@ -1,0 +1,98 @@
+sources:
+
+  - id: bbc-nature-docs
+    title: "BBC Nature Documentaries (1980s–90s)"
+    type: experience/media
+    notes: "Formative. Instilled reverence for the non-human world. Hatred of exploitation for profit."
+    extracted_ideas:
+      - nature-has-intrinsic-value
+      - exploitation-of-wilderness-is-moral-failure
+      - humans-are-part-of-ecology-not-above-it
+
+  - id: shift-happens
+    title: "Shift Happens — J. Albert Mann"
+    type: book
+    notes: |
+      Chronicle of U.S. labor history 1492–2023. Linear from Columbus through gig economy.
+      Key threads: (1) all labor gains came from violence and resistance, not employer goodwill.
+      (2) Division — by race, gender — is a deliberate management tool, not incidental.
+      (3) The state has historically sided with capital against workers.
+      (4) Capitalism's dependence on oppression is continuous from slavery to Uber.
+      Highlights suppressed history: Thibodaux Massacre (1887), Ludlow Massacre (1914).
+    extracted_ideas:
+      - labor-gains-are-extracted-not-given
+      - division-is-a-management-tool
+      - the-state-sides-with-capital
+      - capitalism-oppression-is-continuous
+
+  - id: invisible-women
+    title: "Invisible Women — Caroline Criado Perez"
+    type: book
+    notes: "Systemic invisibility of women in data, design, and policy. Default-male assumption."
+    extracted_ideas:
+      - data-gaps-encode-oppression
+      - design-without-inclusion-is-harm
+      - invisible-does-not-mean-absent
+
+  - id: poverty-by-america
+    title: "Poverty by America — Matthew Desmond"
+    type: book
+    notes: "Poverty is not a natural condition. It is produced and maintained by systems — and by choices of the non-poor."
+    extracted_ideas:
+      - poverty-is-manufactured
+      - middle-class-complicity-in-poverty
+      - exploitation-as-economic-engine
+
+  - id: angela-davis
+    title: "Angela Y. Davis (body of work)"
+    type: author/thinker
+    notes: "Prison abolition, Black liberation, intersectionality. The prison-industrial complex as racial capitalism."
+    extracted_ideas:
+      - abolition-over-reform
+      - race-and-class-are-inseparable
+      - punishment-systems-reproduce-oppression
+
+  - id: how-to-be-antiracist
+    title: "How to Be an Antiracist — Ibram X. Kendi"
+    type: book
+    notes: "Neutrality is complicity. Racism is policy, not just attitude. Antiracism requires active work."
+    extracted_ideas:
+      - neutrality-is-complicity
+      - racism-lives-in-policy-not-just-hearts
+      - antiracism-is-ongoing-practice
+
+  - id: minor-feelings
+    title: "Minor Feelings — Cathy Park Hong"
+    type: book
+    notes: "Asian American experience, model minority myth, racialized shame, the cost of assimilation."
+    extracted_ideas:
+      - model-minority-myth-is-a-weapon
+      - racialized-shame-is-systemic-not-personal
+      - assimilation-exacts-a-cost
+
+  - id: value-of-everything
+    title: "The Value of Everything — Mariana Mazzucato"
+    type: book
+    notes: "Critique of financialization. Value extraction vs. value creation. Public sector as innovator, not burden."
+    extracted_ideas:
+      - extraction-is-not-creation
+      - public-investment-builds-private-wealth
+      - markets-do-not-determine-value-stories-do
+
+  - id: different-mirror
+    title: "A Different Mirror — Ronald Takaki"
+    type: book
+    notes: "Multicultural American history centered from the margins. History as told by the excluded."
+    extracted_ideas:
+      - history-is-written-by-those-in-power
+      - multicultural-lens-is-more-accurate-not-just-kinder
+      - american-identity-is-contested-and-plural
+
+  - id: varoufakis-technofeudalism
+    title: "Yanis Varoufakis — capitalism / techno-feudalism"
+    type: thinker
+    notes: "Capitalism mutating into techno-feudalism. Cloud capital. Platform rent extraction. Democracy vs. algorithmic control."
+    extracted_ideas:
+      - platform-capitalism-is-feudalism-rebranded
+      - algorithmic-systems-concentrate-power
+      - economic-democracy-is-the-real-frontier

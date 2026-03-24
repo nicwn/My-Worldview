@@ -1,0 +1,338 @@
+ideas:
+
+  # --- ENVIRONMENT ---
+  - id: nature-has-intrinsic-value
+    title: "Nature Has Intrinsic Value"
+    domain: ethics
+    claim: "The natural world has value independent of human use or profit."
+    confidence: 0.95
+    importance: 0.9
+    tags: [environment, ethics, anti-exploitation]
+    sources: [bbc-nature-docs]
+    tensions: []
+
+  - id: exploitation-of-wilderness-is-moral-failure
+    title: "Exploiting Wilderness for Profit Is a Moral Failure"
+    domain: ethics
+    claim: "Destroying ecosystems for profit is not a neutral economic act — it is a moral wrong."
+    confidence: 0.95
+    importance: 0.85
+    tags: [environment, capitalism, ethics]
+    sources: [bbc-nature-docs]
+    tensions: [extraction-is-not-creation]
+
+  # --- SYSTEMS & POWER ---
+  - id: poverty-is-manufactured
+    title: "Poverty Is Manufactured"
+    domain: society
+    claim: "Poverty persists not from scarcity or failure, but because systems are designed to produce and maintain it."
+    confidence: 0.9
+    importance: 0.9
+    tags: [poverty, systems, economics]
+    sources: [poverty-by-america]
+    tensions: []
+
+  - id: extraction-is-not-creation
+    title: "Extraction Is Not Creation"
+    domain: ethics/economics
+    claim: "Capturing value from others' labor, land, or public investment is not the same as creating it."
+    confidence: 0.9
+    importance: 0.9
+    tags: [capitalism, value, economics]
+    sources: [value-of-everything, poverty-by-america]
+    tensions: []
+
+  - id: platform-capitalism-is-feudalism-rebranded
+    title: "Platform Capitalism Is Feudalism Rebranded"
+    domain: society/technology
+    claim: "Digital platforms don't compete — they extract rent from cloud capital, reproducing feudal power structures."
+    confidence: 0.8
+    importance: 0.85
+    tags: [technology, capitalism, power]
+    sources: [varoufakis-technofeudalism]
+    tensions: []
+
+  # --- RACE & IDENTITY ---
+  - id: racism-lives-in-policy-not-just-hearts
+    title: "Racism Is Structural, Not Just Attitudinal"
+    domain: society
+    claim: "Racist outcomes are produced by policy, not just individual prejudice. Dismantling racism requires changing systems."
+    confidence: 0.9
+    importance: 0.9
+    tags: [race, policy, antiracism]
+    sources: [how-to-be-antiracist, angela-davis]
+    tensions: []
+
+  - id: neutrality-is-complicity
+    title: "Neutrality Is Complicity"
+    domain: ethics
+    claim: "In the face of injustice, claiming neutrality is not a safe position — it functions as support for the status quo."
+    confidence: 0.85
+    importance: 0.9
+    tags: [ethics, antiracism, justice]
+    sources: [how-to-be-antiracist]
+    tensions: []
+
+  - id: model-minority-myth-is-a-weapon
+    title: "The Model Minority Myth Is a Weapon"
+    domain: society
+    claim: "The 'model minority' framing is used to pit marginalized groups against each other and deny structural racism."
+    confidence: 0.9
+    importance: 0.8
+    tags: [race, Asian American, myth, power]
+    sources: [minor-feelings]
+    tensions: []
+
+  - id: history-is-written-by-those-in-power
+    title: "Dominant History Is Partial History"
+    domain: society/metaphysics
+    claim: "Mainstream historical narratives reflect the perspectives of those who held power. Accurate history requires centering the excluded."
+    confidence: 0.9
+    importance: 0.85
+    tags: [history, power, multiculturalism]
+    sources: [different-mirror]
+    tensions: []
+
+  # --- GENDER & DESIGN ---
+  - id: data-gaps-encode-oppression
+    title: "Data Gaps Encode Oppression"
+    domain: society/technology
+    claim: "When systems are built without data on marginalized groups, the resulting gaps perpetuate harm by design."
+    confidence: 0.9
+    importance: 0.85
+    tags: [gender, data, design, systems]
+    sources: [invisible-women]
+    tensions: []
+
+  # --- PERSONAL POSITION ---
+  - id: care-work-cost-and-gift
+    title: "Care Work Is Both a Gift and a Loss"
+    domain: personal
+    claim: "Choosing to do care work full-time produces deep relational wealth and real personal cost — isolation, lost identity, grief for the career that didn't happen."
+    confidence: 0.95
+    importance: 0.95
+    tags: [care work, identity, parenting, gender, personal]
+    notes: |
+      Felt all of it: gratitude for the close relationship with his kids, isolation, shame and sadness at giving up his own life and career.
+      The shame is politically interesting — he can articulate the feminist case for valuing care work, but still internalized the cultural message that it's not 'real' work.
+      That gap between the politics and the feeling is worth naming.
+    tensions: [political-clarity-vs-internalized-shame]
+
+  - id: code-switching-as-navigation
+    title: "I Navigate, I Don't Perform"
+    domain: personal
+    claim: "Bringing different amounts of the worldview into different rooms is not inauthenticity — it is the practical intelligence of someone who has always occupied multiple worlds."
+    confidence: 0.9
+    importance: 0.8
+    tags: [identity, Chinese American, communication, context]
+    notes: "Doesn't bring the full worldview everywhere. Reads the room. This is likely shaped by Chinese American experience of navigating white-dominant spaces."
+    tensions: []
+
+  - id: diagnosis-clearer-than-blueprint
+    title: "I See What's Wrong More Clearly Than What Replaces It"
+    domain: personal/society
+    claim: "The diagnosis of extractive capitalism is sharp. The full blueprint of what replaces it is still being worked out — and honesty about that gap is itself a value."
+    confidence: 0.95
+    importance: 0.85
+    tags: [strategy, humility, vision, capitalism]
+    notes: "Not a weakness. A form of intellectual honesty that makes the vision more trustworthy, not less."
+    tensions: []
+
+  - id: commons-and-stewardship
+    title: "Land and Nature Require Stewardship, Not Ownership"
+    domain: ethics/society
+    claim: "The commons model — land, nature, and shared resources held in stewardship rather than extracted for private profit — is both morally right and practically necessary."
+    confidence: 0.85
+    importance: 0.85
+    tags: [environment, land, commons, capitalism]
+    sources: [bbc-nature-docs, value-of-everything]
+    tensions: [landlord-vs-anticapitalism]
+
+  - id: grief-for-unrealized-self
+    title: "The Grief Is for What I Didn't Get to Build"
+    domain: personal
+    claim: "The shame about stepping off the career path was not primarily about status — it was grief for a version of myself that had things to make and didn't get to."
+    confidence: 0.85
+    importance: 0.9
+    tags: [personal, ambition, identity, grief, care work]
+    notes: "A & B (cultural/gender pressure) are probably there subconsciously, but C is the honest core: his own ambition. He had projects. A self that wanted to build something."
+    tensions: [ambition-vs-care]
+
+  - id: power-capture-is-universal
+    title: "Power Corrupts Not Through Evil but Through Logic"
+    domain: society
+    claim: "People who reach positions of power almost universally work to protect and propagate the system that elevated them — not from malice, but from the internal logic of having something to lose."
+    confidence: 0.9
+    importance: 0.9
+    tags: [power, systems, human nature, capitalism]
+    notes: "Not contradiction with 'most people are good' — same person, different position. The system selects for self-protection at the top."
+    tensions: [most-people-are-good-but-trapped]
+
+  - id: philanthropy-as-system-preservation
+    title: "Philanthropy Preserves the System It Claims to Fix"
+    domain: society/ethics
+    claim: "The wealthy 'helping the poor' through charity maintains the power structure that produces poverty. It is not generosity — it is insurance for the status quo."
+    confidence: 0.9
+    importance: 0.9
+    tags: [capitalism, philanthropy, poverty, power]
+    sources: [poverty-by-america, value-of-everything]
+    tensions: []
+
+  - id: migration-not-revolution
+    title: "Build the Alternative — Then Move People to It"
+    domain: society/strategy
+    claim: "The path out of extractive capitalism is not violent revolution or gradual reform — it is building a visibly fairer system, attracting people to it, and leaving the old system holding the bag."
+    confidence: 0.85
+    importance: 0.95
+    tags: [strategy, capitalism, alternatives, change, vision]
+    notes: |
+      Not confrontational. Not naive. A kind of political migration theory: systems collapse when they lose participants.
+      Feudalism didn't end in a single revolution — it became unviable as alternatives emerged.
+      This is the long game.
+    tensions: [migration-vs-scale-problem]
+
+  - id: narrative-as-infrastructure
+    title: "Culture and Narrative Are Political Infrastructure"
+    domain: society/strategy
+    claim: "The system runs on stories about what is natural, deserved, and possible. Changing those stories is not soft work — it is the foundation everything else is built on."
+    confidence: 0.9
+    importance: 0.9
+    tags: [culture, narrative, strategy, change]
+    tensions: []
+
+  - id: malicious-compliance-plus-build
+    title: "Malicious Compliance + Build the Alternative"
+    domain: ethics/society
+    claim: "Engage with broken institutions strategically — use their own rules against them — while putting real energy into building fairer systems outside them."
+    confidence: 0.9
+    importance: 0.9
+    tags: [institutions, strategy, reform, alternatives, tactics]
+    notes: |
+      Not naive reform. Not cynical withdrawal. A dual-track: subvert from within where useful, build outside where possible.
+      'Malicious compliance' implies a kind of judo — using the system's weight against itself.
+    tensions: []
+
+  - id: chinese-american-position
+    title: "Chinese American: The Model Minority Myth Is Personal"
+    domain: personal/society
+    claim: "As a Chinese American, the model minority framing is not an abstract political critique — it is something lived, felt, and navigated. Cathy Park Hong's reckoning is his reckoning."
+    confidence: 0.95
+    importance: 0.9
+    tags: [race, Chinese American, identity, model minority, personal]
+    sources: [minor-feelings]
+    tensions: []
+
+  - id: complicity-as-lived-condition
+    title: "Complicity Is a Condition, Not a Character Flaw"
+    domain: personal/ethics
+    claim: "Living inside unjust systems while opposing them is not hypocrisy — it is the honest position of almost everyone who has ever worked for change."
+    confidence: 0.9
+    importance: 0.95
+    tags: [ethics, self-awareness, capitalism, contradiction]
+    sources: [poverty-by-america]
+    notes: "Owns rental property via inheritance from wife's parents — funded stay-at-home parenting, which itself revealed the systemic invisibility of care work. The contradiction is held, not resolved."
+    tensions: [landlord-vs-anticapitalism]
+
+  - id: care-labor-is-invisible-economy
+    title: "Unpaid Care Labor Is the Hidden Foundation of Everything"
+    domain: society/personal
+    claim: "The economy depends on unpaid labor — disproportionately done by women — that is systematically uncounted, unvalued, and unprotected."
+    confidence: 0.95
+    importance: 0.95
+    tags: [gender, labor, care work, economics, personal]
+    sources: [invisible-women]
+    notes: "Understood through embodied experience as a stay-at-home father, not just theory."
+    tensions: []
+
+  - id: most-people-are-good-but-trapped
+    title: "Most People Are Good — The System Traps Them"
+    domain: society
+    claim: "The perpetuation of harm is not primarily driven by malice. Most people are decent but kept in survival mode by a system that requires their compliance."
+    confidence: 0.9
+    importance: 0.9
+    tags: [human nature, capitalism, systems, empathy]
+    sources: [poverty-by-america, how-to-be-antiracist]
+    notes: "This is not an excuse for inaction — it's a diagnosis. The target is the system, not the person."
+    tensions: [systemic-vs-individual-accountability]
+
+  - id: capitalism-concentrates-inevitably
+    title: "Capitalism Inevitably Concentrates Wealth and Power"
+    domain: society/economics
+    claim: "Concentration of wealth and power is not a bug of capitalism — it is its natural endpoint, absent radical countervailing force."
+    confidence: 0.9
+    importance: 0.95
+    tags: [capitalism, power, inequality, economics]
+    sources: [value-of-everything, varoufakis-technofeudalism, poverty-by-america]
+    tensions: []
+
+  - id: optimism-as-disposition-not-delusion
+    title: "Optimism Is a Disposition, Not a Conclusion"
+    domain: personal
+    claim: "Optimism is not a belief that things will be fine — it is a natural orientation that fuels action despite knowing how grim the odds are."
+    confidence: 0.9
+    importance: 0.85
+    tags: [personal, hope, temperament, action]
+    notes: "Naturally optimistic in voice and thought. Aware of the grimness underneath. Doesn't pretend. Just leads with possibility."
+    tensions: [optimism-vs-honest-pessimism]
+
+  # --- LABOR & HISTORY ---
+  - id: labor-gains-are-extracted-not-given
+    title: "Every Labor Gain Was Extracted, Not Given"
+    domain: society/history
+    claim: "Weekends, minimum wage, workplace safety — none of it came from employer goodwill. It came from workers who risked and absorbed violence in large enough numbers that concessions became cheaper than continued resistance."
+    confidence: 0.98
+    importance: 0.95
+    tags: [labor, history, capitalism, violence, unions]
+    sources: [shift-happens]
+    notes: "The gains look natural now. They were not. They are held in place by the same logic that created them: organized power."
+
+  - id: division-is-a-management-tool
+    title: "Dividing Workers by Race and Gender Is a Management Strategy"
+    domain: society/history
+    claim: "Capital has always used racial and gender division to fracture worker solidarity. Unions that excluded women and minorities didn't just fail morally — they failed strategically, by doing capital's work for it."
+    confidence: 0.95
+    importance: 0.95
+    tags: [labor, race, gender, capitalism, solidarity]
+    sources: [shift-happens]
+    supports: [racism-lives-in-policy-not-just-hearts, model-minority-myth-is-a-weapon]
+
+  - id: the-state-sides-with-capital
+    title: "The State Has Historically Sided with Capital Against Workers"
+    domain: society/history
+    claim: "Government agencies, the military, and the courts have been systematically deployed against labor organizing — from the Thibodaux and Ludlow massacres to PATCO. The state is not a neutral arbiter."
+    confidence: 0.9
+    importance: 0.9
+    tags: [labor, state, history, capitalism, power]
+    sources: [shift-happens]
+    supports: [poverty-is-manufactured, neutrality-is-complicity]
+
+  - id: capitalism-oppression-is-continuous
+    title: "Capitalism's Dependence on Oppression Is Unbroken from 1492 to Now"
+    domain: society/history
+    claim: "From colonial slavery to gig economy misclassification, the mechanism is the same: extract maximum value from labor while minimizing what workers can claim in return. The form changes. The logic doesn't."
+    confidence: 0.95
+    importance: 0.95
+    tags: [capitalism, labor, history, oppression, continuity]
+    sources: [shift-happens, angela-davis, poverty-by-america]
+    supports: [capitalism-concentrates-inevitably, extraction-is-not-creation]
+
+  - id: suppressed-history-as-weapon
+    title: "The History They Don't Teach Is the History That Matters Most"
+    domain: society/history
+    claim: "The erasure of labor history — Thibodaux, Ludlow, the Red Scares, the strategic use of anti-union narrative — is not accidental. Keeping workers ignorant of their own history is itself a form of management."
+    confidence: 0.9
+    importance: 0.9
+    tags: [history, labor, narrative, power, education]
+    sources: [shift-happens, different-mirror]
+    supports: [history-is-written-by-those-in-power, narrative-as-infrastructure]
+
+  # --- ABOLITION & REFORM ---
+  - id: abolition-over-reform
+    title: "Some Systems Cannot Be Reformed — They Must Be Abolished"
+    domain: ethics/society
+    claim: "Certain institutions (e.g. mass incarceration) are so structurally harmful that reform perpetuates them. Abolition is the honest position."
+    confidence: 0.75
+    importance: 0.85
+    tags: [abolition, prison, systems, justice]
+    sources: [angela-davis]
+    tensions: [abolition-vs-incrementalism]
